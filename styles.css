@@ -1,15 +1,67 @@
-p {
-  font-family: sofiapro-medium;
-  font-size: 16px;
-  font-weight: 500;
-  color: #000000;
+:root {
+  --deepLavendar: #5a4d7a;
+  --lilac: #b8a4d4;
+  --dustyMauve: #f3bfc2;
+  --blush: #f3efe6;
 }
-button {
-  background-color: white; /* (#1) */
-	border: 1px solid black; /* (#2) */
+h1 {
+  text-decoration: underline;
+}
+* {
+  margin: 0px;
+}
+nav a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  padding: 10px 15px;
+}
+nav a:hover {
+  background-color: var(--deepLavendar);
+}
+.dropdown {
+  display: inline-block;
+}
+.dropdown button {
+  background-color: var(--lilac);
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+}
+.dropdown a {
+  display: block;
+  color: black;
+  text-decoration: none;
+  padding: 10px 15px;
+}
+.dropdown .content {
+  display: none;
+  position: absolute;
+  background-color: var(--lilac);
+  min-width: 100px;
+  box-shadow: 2px 2px 5px hsla(0, 0%, 0%, 0.8);
+}
+.dropdown:hover .content {
+  display: block;
+}
+.dropdown:hover button {
+  background-color: var(--deepLavendar);
+}
+.dropdown a:hover {
+  background-color: var(--deepLavendar);
 }
 
-button:hover {
-	border-bottom: 5px solid black; /* (#3) */
-  cursor: pointer; /* (#3) */
+ul {
+  list-style: none;
+  background-color: var(--lilac);
+  border-bottom: 8px solid var(--deepLavendar);
+}
+nav ul {
+  display: flex;
+}
+nav li {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
