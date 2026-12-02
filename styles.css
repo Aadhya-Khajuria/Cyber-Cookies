@@ -4,3 +4,12 @@ p {
   font-weight: 500;
   color: #000000;
 }
+button {
+  background-color: white; /* (#1) */
+	border: 1px solid black; /* (#2) */
+}
+
+button:hover {
+	border-bottom: 5px solid black; /* (#3) */
+  cursor: pointer; /* (#3) */
+}
