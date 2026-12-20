@@ -541,3 +541,277 @@ footer p {
 
 }
 
+
+/* CONTACT PAGE */
+
+.contact-hero {
+  padding: 100px 12%;
+  text-align: center;
+  background: #e8e0ef;
+}
+
+.contact-hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(40px, 5vw, 65px);
+  line-height: 1.25;
+  color: var(--deepLavendar);
+  margin-bottom: 25px;
+}
+
+.contact-hero h1 span {
+  color: #a17bab;
+}
+
+.contact-hero > p:not(.eyebrow) {
+  max-width: 650px;
+  margin: auto;
+  color: #625c6d;
+  line-height: 1.9;
+}
+
+.contact-tag {
+  margin-top: 35px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #92769f;
+}
+
+/* CONTACT DETAILS */
+
+.contact-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 70px;
+  padding: 90px 10%;
+}
+
+.contact-intro h2,
+.youtube-content h2 {
+  font-family: "Playfair Display", serif;
+  color: var(--deepLavendar);
+  font-size: 43px;
+  line-height: 1.25;
+  margin-bottom: 20px;
+}
+
+.contact-intro > p:not(.eyebrow) {
+  color: #625c6d;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 15px;
+}
+
+.contact-list {
+  list-style: none;
+  margin-top: 15px;
+}
+
+.contact-list li {
+  padding: 10px 0;
+  color: #625c6d;
+  font-size: 14px;
+}
+
+/* EMAIL CARD */
+
+.contact-card {
+  background: white;
+  border: 1px solid #e7dfed;
+  border-radius: 18px;
+  padding: 45px 35px;
+  text-align: center;
+  box-shadow: 0 10px 35px rgba(90, 77, 122, 0.07);
+}
+
+.contact-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 25px;
+  background: #e8e0ef;
+  border-radius: 50%;
+  font-size: 28px;
+  color: var(--deepLavendar);
+}
+
+.contact-card h3 {
+  font-family: "Playfair Display", serif;
+  color: var(--deepLavendar);
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.contact-card > p:not(.eyebrow) {
+  color: #716a7b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.email-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 18px;
+  background: var(--deepLavendar);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.25s;
+  overflow-wrap: anywhere;
+}
+
+.email-btn:hover {
+  background: #796a9c;
+  transform: translateY(-3px);
+}
+
+.email-note {
+  margin-top: 20px;
+  font-size: 12px !important;
+}
+
+/* YOUTUBE */
+
+.youtube-section {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 60px;
+  padding: 85px 10%;
+  background: #e8e0ef;
+}
+
+.youtube-content > p:not(.eyebrow) {
+  color: #625c6d;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.youtube-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 14px 24px;
+  background: var(--deepLavendar);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  transition: 0.25s;
+}
+
+.youtube-btn:hover {
+  background: #796a9c;
+  transform: translateY(-3px);
+}
+
+/* YOUTUBE VISUAL */
+
+.youtube-visual {
+  min-height: 280px;
+  background: var(--deepLavendar);
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  padding: 30px;
+}
+
+.youtube-symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 85px;
+  height: 85px;
+  background: #f3bfc2;
+  color: var(--deepLavendar);
+  border-radius: 22px;
+  font-size: 38px;
+  padding-left: 5px;
+  margin-bottom: 25px;
+}
+
+.youtube-visual > p {
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.youtube-visual span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #e2d9ec;
+}
+
+/* THANK YOU */
+
+.thankyou-section {
+  padding: 90px 12%;
+  text-align: center;
+}
+
+.thankyou-section h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(30px, 4vw, 43px);
+  color: var(--deepLavendar);
+  margin-bottom: 20px;
+}
+
+.thankyou-section > p:not(.eyebrow):not(.signature) {
+  max-width: 650px;
+  margin: auto;
+  color: #716a7b;
+  line-height: 1.9;
+}
+
+.thankyou-section h3 {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #716a7b;
+}
+
+.signature {
+  font-family: "Playfair Display", serif;
+  color: #a17bab;
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+  .contact-hero {
+    padding: 70px 7%;
+  }
+
+  .contact-section {
+    grid-template-columns: 1fr;
+    padding: 65px 8%;
+    gap: 40px;
+  }
+
+  .contact-card {
+    padding: 35px 20px;
+  }
+
+  .youtube-section {
+    grid-template-columns: 1fr;
+    padding: 65px 8%;
+    gap: 35px;
+  }
+
+  .thankyou-section {
+    padding: 65px 8%;
+  }
+
+}
