@@ -1,8 +1,8 @@
 :root {
-  --deepLavendar: #5a4d7a;
-  --lilac: #b8a4d4;
-  --dustyMauve: #f3bfc2;
-  --blush: #f3efe6;
+  --greyGreen: #70917a;
+  --pastelGreyGreen: #b1d8b7;
+  --offWhite: #f1efe7;
+  --cream: #fffefa;
 }
 h1 {
   text-decoration: underline;
