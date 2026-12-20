@@ -11,6 +11,50 @@
       align-items: center;
       gap: 25px;
     }
+
+    .sponsor-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    /* Pill-shaped lavender box style from your image */
+    .sponsor-card {
+      background-color: #DFD8EC;
+      border: 8px solid #D0C7E2;
+      border-radius: 36px;
+      padding: 24px 32px;
+      color: #2E2B33;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .sponsor-info p {
+      margin: 12px 0 0 0;
+      line-height: 1.5;
+      font-size: 16px;
+    }
+
+    /* Tier button styling */
+    .tier-btn {
+      display: inline-block;
+      background-color: #B4A5D6;
+      color: #1F1C24;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+      padding: 10px 22px;
+      border: none;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+    .tier-btn:hover {
+      background-color: #9D8AC7;
+      transform: translateY(-1px);
+    }
   </style>
 </head>
 <body>
@@ -35,30 +79,30 @@
     <h1 class="sponsor-heading">Sponsors!</h1>
 
     <div class="sponsor-grid">
-      <div class="sponsor-card sponsor-card-reverse">
+      <div class="sponsor-card">
         <div class="sponsor-info">
           <h2>Sponsorship</h2>
           <p>Currently we do not have any sponsors, so if you're interested in sponsoring us, please do reach out! We would greatly appreciate the help and you would get benefits too!</p>
         </div>
       </div>
 
-      <div class="sponsor-card sponsor-card-reverse">
+      <div class="sponsor-card">
         <div class="sponsor-info">
-          <h2>Gold Tier £500+:</h2>
+          <a href="contact_us.html" class="tier-btn">Gold Tier £500+</a>
           <p>We will put your company name and logo on the front of our portfolio saying how you supported us, as well as on our website on the home page. We will also include your name in a list of sponsors on our table at the Regional competition (and any public events we might attend), put a sticker of your company logo on our robot, and thank and tag you on our YouTube page, CyberCookies-FTC.</p>
         </div>
       </div>
 
-      <div class="sponsor-card sponsor-card-reverse">
+      <div class="sponsor-card">
         <div class="sponsor-info">
-          <h2>Silver Tier £300–£500:</h2>
+          <a href="contact_us.html" class="tier-btn">Silver Tier £300–£500</a>
           <p>We will put a sticker of your company logo on our robot, thank and tag you on our YouTube page, and include your name in a list of sponsors on our table at the Regional competition and any public events we might attend.</p>
         </div>
       </div>
 
-      <div class="sponsor-card sponsor-card-reverse">
+      <div class="sponsor-card">
         <div class="sponsor-info">
-          <h2>Bronze Tier £100–£300:</h2>
+          <a href="contact_us.html" class="tier-btn">Bronze Tier £100–£300</a>
           <p>We will put your company logo as a sticker on our robot, include your company name on our portfolio, and thank and tag you on our YouTube page.</p>
         </div>
       </div>
