@@ -65,3 +65,32 @@ nav ul {
 nav li {
   font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
+ * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+ }
+button {
+  background-color: var(--deepLavendar);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+ }
+ 
+ 
+ button:hover {
+  background-color: var(--lilac);
+  transform: scale(1.05);
+ }
+img {
+   max-width: 400px;
+  height:auto;
+  border: 10px solid var(--lilac);
+  border-radius: 150px;
+  margin: 15px;
+ }
