@@ -145,26 +145,27 @@ section {
    Same styling across all six pages.
    ========================================================= */
 
+/* =========================================================
+   2. NAVIGATION — CONSISTENT ACROSS ALL PAGES
+   ========================================================= */
+
 .site-header {
     position: sticky;
     top: 0;
-    left: 0;
     z-index: 1000;
     width: 100%;
-    background: rgba(255, 253, 249, 0.96);
+    background: rgba(255, 253, 249, 0.97);
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
     border-bottom: 1px solid rgba(220, 210, 230, 0.45);
 }
 
-/* Main navbar layout */
-
-.site-header .navbar {
+.navbar {
     width: 100%;
     max-width: 1400px;
-    min-height: 82px;
-    padding: 12px 5%;
+    min-height: 86px;
     margin: 0 auto;
+    padding: 12px 5%;
 
     display: flex;
     align-items: center;
@@ -172,144 +173,252 @@ section {
     gap: 30px;
 }
 
-/* Logo - supports both .brand and .logo */
+/* LOGO */
 
-.site-header .brand,
-.site-header .logo {
+.brand {
     display: inline-flex;
     align-items: center;
-    justify-content: flex-start;
     flex-shrink: 0;
     gap: 10px;
 
     color: var(--dark);
-    font-family: inherit;
-    font-size: 1.35rem;
-    font-weight: 800;
-    letter-spacing: -0.7px;
-    line-height: 1;
     text-decoration: none;
     white-space: nowrap;
 }
 
-.site-header .brand-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    color: var(--lavender-dark);
-    font-size: 1.8rem;
-    line-height: 1;
-}
-
-/* Logo image, if used instead of an emoji */
-
-.site-header .brand img,
-.site-header .logo img {
-    width: 42px;
-    height: 42px;
-    object-fit: contain;
-}
-
-/* Navigation links */
-
-.site-header .nav-links {
+.brand-icon {
     display: flex;
     align-items: center;
     justify-content: center;
-    flex-wrap: nowrap;
-    gap: 28px;
+
+    color: var(--lavender-dark);
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 3px;
+    line-height: 1.1;
+}
+
+.brand-text strong {
+    color: var(--dark);
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.brand-text small {
+    color: var(--muted);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+
+    gap: clamp(13px, 2vw, 27px);
 
     margin: 0;
     padding: 0;
     list-style: none;
 }
 
-/* Supports links placed directly inside nav-links
-   or inside list items */
+.nav-links li {
+    list-style: none;
+}
 
-.site-header .nav-links > a,
-.site-header .nav-links > li > a {
+.nav-links a {
     position: relative;
-    display: inline-flex;
-    align-items: center;
+    display: inline-block;
 
     padding: 10px 0;
 
     color: var(--text);
-    font-family: inherit;
-    font-size: 0.87rem;
-    font-weight: 650;
-    line-height: 1.4;
-    text-decoration: none;
+    font-size: 0.84rem;
+    font-weight: 700;
     white-space: nowrap;
 
+    text-decoration: none;
     transition: color 0.25s ease;
 }
 
-/* Hover and active link */
-
-.site-header .nav-links > a:hover,
-.site-header .nav-links > li > a:hover,
-.site-header .nav-links > a.active,
-.site-header .nav-links > li > a.active {
+.nav-links a:hover,
+.nav-links a.active {
     color: var(--lavender-dark);
 }
 
-/* Underline animation */
+/* ACTIVE PAGE UNDERLINE */
 
-.site-header .nav-links > a::after,
-.site-header .nav-links > li > a::after {
+.nav-links a.active::after {
     content: "";
     position: absolute;
-    left: 0;
-    bottom: 3px;
 
-    width: 0;
+    left: 0;
+    bottom: 2px;
+
+    width: 100%;
     height: 2px;
 
     border-radius: 5px;
-    background: var(--lavender);
-
-    transition: width 0.25s ease;
+    background: var(--lavender-dark);
 }
 
-.site-header .nav-links > a:hover::after,
-.site-header .nav-links > li > a:hover::after,
-.site-header .nav-links > a.active::after,
-.site-header .nav-links > li > a.active::after {
-    width: 100%;
-}
+/* YOUTUBE BUTTON */
 
-/* YouTube button */
-
-.site-header .youtube-link {
+.youtube-link {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     flex-shrink: 0;
 
     padding: 10px 16px;
-    border: 1px solid #f5dce7;
-    border-radius: 30px;
 
     background: var(--pink-light);
     color: #a65e81;
 
-    font-family: inherit;
-    font-size: 0.82rem;
-    font-weight: 750;
-    line-height: 1.4;
+    border: 1px solid #f5dce7;
+    border-radius: 30px;
+
+    font-size: 0.78rem;
+    font-weight: 800;
     white-space: nowrap;
 
-    transition: background 0.25s ease, transform 0.25s ease;
+    text-decoration: none;
+    transition: all 0.25s ease;
 }
 
-.site-header .youtube-link:hover {
+.youtube-link:hover {
     background: var(--pink);
     transform: translateY(-2px);
 }
 
+/* MOBILE MENU BUTTON */
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: var(--lavender-light);
+    color: var(--lavender-dark);
+
+    padding: 9px 13px;
+    border-radius: 12px;
+
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+/* TABLET NAVIGATION */
+
+@media (max-width: 1100px) {
+    .navbar {
+        gap: 18px;
+        padding-left: 3%;
+        padding-right: 3%;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .nav-links a {
+        font-size: 0.78rem;
+    }
+
+    .brand-text strong {
+        font-size: 1.1rem;
+    }
+
+    .youtube-link {
+        padding: 9px 12px;
+        font-size: 0.72rem;
+    }
+}
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 850px) {
+    .navbar {
+        min-height: auto;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 15px 5%;
+        gap: 12px;
+    }
+
+    .brand {
+        margin-right: auto;
+    }
+
+    .menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav-links {
+        order: 4;
+        flex: 0 0 100%;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+
+        gap: 8px 22px;
+        padding-top: 12px;
+        border-top: 1px solid var(--border);
+    }
+
+    .nav-links a {
+        font-size: 0.82rem;
+    }
+
+    .youtube-link {
+        order: 3;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+    .navbar {
+        padding: 13px 4%;
+    }
+
+    .brand-text strong {
+        font-size: 1.05rem;
+    }
+
+    .brand-text small {
+        font-size: 0.62rem;
+    }
+
+    .brand-icon {
+        font-size: 1.7rem;
+    }
+
+    .youtube-link {
+        padding: 8px 10px;
+        font-size: 0.68rem;
+    }
+
+    .nav-links {
+        gap: 8px 15px;
+    }
+
+    .nav-links a {
+        font-size: 0.76rem;
+    }
+}
 
 /* =========================================================
    3. BUTTONS
