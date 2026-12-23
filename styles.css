@@ -141,90 +141,171 @@ section {
 
 
 /* =========================================================
-   2. NAVIGATION
+   2. CONSISTENT NAVIGATION
+   Same styling across all six pages.
    ========================================================= */
 
 .site-header {
     position: sticky;
     top: 0;
+    left: 0;
     z-index: 1000;
     width: 100%;
-    background: rgba(255, 253, 249, 0.94);
+    background: rgba(255, 253, 249, 0.96);
     backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
     border-bottom: 1px solid rgba(220, 210, 230, 0.45);
 }
 
-.navbar {
+/* Main navbar layout */
+
+.site-header .navbar {
+    width: 100%;
     max-width: 1400px;
     min-height: 82px;
     padding: 12px 5%;
-    margin: auto;
+    margin: 0 auto;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 25px;
+    gap: 30px;
 }
 
-.brand {
+/* Logo - supports both .brand and .logo */
+
+.site-header .brand,
+.site-header .logo {
     display: inline-flex;
     align-items: center;
-    gap: 9px;
+    justify-content: flex-start;
+    flex-shrink: 0;
+    gap: 10px;
+
     color: var(--dark);
+    font-family: inherit;
     font-size: 1.35rem;
     font-weight: 800;
     letter-spacing: -0.7px;
+    line-height: 1;
+    text-decoration: none;
     white-space: nowrap;
 }
 
-.brand-icon {
+.site-header .brand-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
     color: var(--lavender-dark);
     font-size: 1.8rem;
+    line-height: 1;
 }
 
-.nav-links {
+/* Logo image, if used instead of an emoji */
+
+.site-header .brand img,
+.site-header .logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+/* Navigation links */
+
+.site-header .nav-links {
     display: flex;
     align-items: center;
-    gap: 25px;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 28px;
+
+    margin: 0;
+    padding: 0;
     list-style: none;
 }
 
-.nav-links a {
+/* Supports links placed directly inside nav-links
+   or inside list items */
+
+.site-header .nav-links > a,
+.site-header .nav-links > li > a {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+
+    padding: 10px 0;
+
     color: var(--text);
+    font-family: inherit;
     font-size: 0.87rem;
     font-weight: 650;
+    line-height: 1.4;
+    text-decoration: none;
+    white-space: nowrap;
+
     transition: color 0.25s ease;
-    position: relative;
 }
 
-.nav-links a:hover,
-.nav-links a.active {
+/* Hover and active link */
+
+.site-header .nav-links > a:hover,
+.site-header .nav-links > li > a:hover,
+.site-header .nav-links > a.active,
+.site-header .nav-links > li > a.active {
     color: var(--lavender-dark);
 }
 
-.nav-links a.active::after {
+/* Underline animation */
+
+.site-header .nav-links > a::after,
+.site-header .nav-links > li > a::after {
     content: "";
     position: absolute;
-    bottom: -9px;
     left: 0;
-    width: 100%;
+    bottom: 3px;
+
+    width: 0;
     height: 2px;
+
     border-radius: 5px;
     background: var(--lavender);
+
+    transition: width 0.25s ease;
 }
 
-.youtube-link {
+.site-header .nav-links > a:hover::after,
+.site-header .nav-links > li > a:hover::after,
+.site-header .nav-links > a.active::after,
+.site-header .nav-links > li > a.active::after {
+    width: 100%;
+}
+
+/* YouTube button */
+
+.site-header .youtube-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    padding: 10px 16px;
+    border: 1px solid #f5dce7;
+    border-radius: 30px;
+
     background: var(--pink-light);
     color: #a65e81;
-    border: 1px solid #f5dce7;
-    padding: 10px 16px;
-    border-radius: 30px;
+
+    font-family: inherit;
     font-size: 0.82rem;
     font-weight: 750;
+    line-height: 1.4;
     white-space: nowrap;
-    transition: 0.25s ease;
+
+    transition: background 0.25s ease, transform 0.25s ease;
 }
 
-.youtube-link:hover {
+.site-header .youtube-link:hover {
     background: var(--pink);
     transform: translateY(-2px);
 }
@@ -1944,23 +2025,32 @@ img {
 
 @media (max-width: 1050px) {
 
-    .navbar {
+    /* Consistent tablet navbar */
+
+    .site-header .navbar {
+        min-height: 82px;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 15px 25px;
-        padding: 16px 4%;
+        gap: 12px 25px;
+        padding: 15px 4%;
     }
 
-    .nav-links {
+    .site-header .nav-links {
         order: 3;
         width: 100%;
         justify-content: center;
         flex-wrap: wrap;
-        gap: 15px 24px;
+        gap: 12px 25px;
     }
 
-    .nav-links a.active::after {
-        bottom: -5px;
+    .site-header .nav-links > a,
+    .site-header .nav-links > li > a {
+        font-size: 0.85rem;
+    }
+
+    .site-header .nav-links > a.active::after,
+    .site-header .nav-links > li > a.active::after {
+        bottom: 3px;
     }
 
     .home-hero,
@@ -2012,26 +2102,42 @@ img {
         font-size: 2.1rem;
     }
 
-    .navbar {
+    /* Consistent mobile navbar */
+
+    .site-header .navbar {
         min-height: auto;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
         padding: 15px 5%;
         gap: 13px;
     }
 
-    .brand {
+    .site-header .brand,
+    .site-header .logo {
         font-size: 1.2rem;
     }
 
-    .youtube-link {
+    .site-header .brand-icon {
+        font-size: 1.6rem;
+    }
+
+    .site-header .youtube-link {
         padding: 8px 12px;
     }
 
-    .nav-links {
-        gap: 12px 17px;
+    .site-header .nav-links {
+        order: 0;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px 17px;
     }
 
-    .nav-links a {
+    .site-header .nav-links > a,
+    .site-header .nav-links > li > a {
         font-size: 0.78rem;
+        padding: 7px 0;
     }
 
     .home-hero,
@@ -2172,11 +2278,12 @@ img {
         padding: 55px 5%;
     }
 
-    .nav-links {
-        gap: 10px 13px;
+    .site-header .nav-links {
+        gap: 7px 13px;
     }
 
-    .nav-links a {
+    .site-header .nav-links > a,
+    .site-header .nav-links > li > a {
         font-size: 0.73rem;
     }
 
@@ -2249,3 +2356,4 @@ button:focus-visible {
         transition-duration: 0.01ms !important;
     }
 }
+
