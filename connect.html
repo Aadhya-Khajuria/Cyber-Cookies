@@ -1,314 +1,339 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us | CyberCookies FTC #37863</title>
+    <meta name="description" content="Meet CyberCookies, an all-girls FIRST Tech Challenge robotics team from Cambridge.">
+    <title>About Us | CyberCookies</title>
     <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-<header class="site-header">
-    <a href="index.html" class="brand">
-        <span class="brand-icon">🍪</span>
-        <span class="brand-text">
-            <strong>CyberCookies</strong>
-            <small><span class="status-dot"></span> FTC #37863</small>
-        </span>
-    </a>
+    <!-- NAVIGATION -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="brand">
+                <span class="brand-icon">✿</span>
+                CyberCookies
+            </a>
 
-    <nav class="main-nav">
-        <a href="index.html" class="nav-link">Home</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="connect.html" class="active">About Us</a></li>
+                <li><a href="think.html">Our Robot</a></li>
+                <li><a href="outreach.html">Outreach</a></li>
+                <li><a href="sponsors.html">Sponsors</a></li>
+                <li><a href="contact_us.html">Contact</a></li>
+            </ul>
 
-        <div class="nav-dropdown">
-            <a href="connect.html" class="nav-link active">About <span>⌄</span></a>
-            <div class="nav-dropdown-content">
-                <a href="connect.html">Our Team</a>
+            <a href="https://www.youtube.com/channel/UC4KKYs1yAHdeZ5l2COskjWQ"
+               class="youtube-link"
+               target="_blank"
+               rel="noopener noreferrer">
+                YouTube ↗
+            </a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- PAGE HERO -->
+        <section class="about-hero">
+            <div class="about-hero-content">
+                <p class="eyebrow">GET TO KNOW US</p>
+
+                <h1>
+                    Meet the
+                    <span class="text-lavender">CyberCookies!</span>
+                </h1>
+
+                <p class="about-hero-description">
+                    We are an all-girls FIRST Tech Challenge robotics team
+                    based in Cambridge, UK. We bring together creativity,
+                    curiosity and engineering to take on challenges and
+                    explore the world of STEM.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="think.html" class="btn btn-primary">
+                        Meet Our Robot
+                    </a>
+
+                    <a href="outreach.html" class="btn btn-secondary">
+                        What We Do
+                    </a>
+                </div>
+            </div>
+
+            <div class="about-hero-visual">
+                <div class="about-image-card">
+                    <img
+                        src="team-photo.jpg"
+                        alt="The CyberCookies robotics team"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                    >
+
+                    <div class="image-placeholder" style="display:none;">
+                        <span>📸</span>
+                        <p>Add your team photo here!</p>
+                    </div>
+                </div>
+
+                <span class="about-decoration decoration-one">✦</span>
+                <span class="about-decoration decoration-two">✿</span>
+            </div>
+        </section>
+
+
+        <!-- OUR STORY -->
+        <section class="about-story section-padding">
+            <div class="section-heading">
+                <p class="eyebrow">OUR STORY</p>
+                <h2>More than just <span class="text-lavender">robots.</span></h2>
+            </div>
+
+            <div class="story-content">
+                <div class="story-text">
+                    <p>
+                        CyberCookies is an all-girls robotics team from
+                        Cambridge, England, competing in the FIRST Tech
+                        Challenge (FTC).
+                    </p>
+
+                    <p>
+                        We formed with a shared interest in technology,
+                        problem-solving and engineering. Through robotics,
+                        we get to turn ideas into something real, learn
+                        new skills and challenge ourselves along the way.
+                    </p>
+
+                    <p>
+                        Our journey is about more than building a robot.
+                        It is also about teamwork, creativity, learning
+                        from mistakes and encouraging more young people
+                        to discover STEM.
+                    </p>
+                </div>
+
+                <div class="story-highlight-card">
+                    <span class="highlight-icon">🍪</span>
+                    <h3>Our little idea, our big ambition.</h3>
+                    <p>
+                        A team built on curiosity, collaboration and
+                        a love of creating things.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- OUR MISSION -->
+        <section class="mission-section section-padding">
+            <div class="mission-card">
+                <div class="mission-icon">🚀</div>
+
+                <p class="eyebrow">OUR MISSION</p>
+
+                <h2>Making space for the next generation of creators.</h2>
+
+                <p>
+                    We want to develop our engineering and problem-solving
+                    skills while helping inspire other young people,
+                    especially girls, to explore science, technology,
+                    engineering and mathematics.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- WHAT WE VALUE -->
+        <section class="values-section section-padding">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT MATTERS TO US</p>
+                <h2>The things that make <span class="text-lavender">our team.</span></h2>
+                <p>
+                    Robotics is about much more than the finished machine.
+                    These are the values we bring to every challenge.
+                </p>
+            </div>
+
+            <div class="values-grid">
+
+                <article class="value-card lavender-card">
+                    <span class="value-icon">💡</span>
+                    <h3>Curiosity</h3>
+                    <p>
+                        Asking questions, exploring ideas and always
+                        looking for something new to learn.
+                    </p>
+                </article>
+
+                <article class="value-card pink-card">
+                    <span class="value-icon">🤝</span>
+                    <h3>Teamwork</h3>
+                    <p>
+                        Sharing ideas, supporting each other and
+                        working together to solve problems.
+                    </p>
+                </article>
+
+                <article class="value-card mint-card">
+                    <span class="value-icon">⚙️</span>
+                    <h3>Innovation</h3>
+                    <p>
+                        Experimenting, designing and finding creative
+                        ways to approach engineering challenges.
+                    </p>
+                </article>
+
+                <article class="value-card peach-card">
+                    <span class="value-icon">🌱</span>
+                    <h3>Growth</h3>
+                    <p>
+                        Learning from setbacks, improving our skills
+                        and becoming more confident along the way.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- FTC -->
+        <section class="ftc-section section-padding">
+            <div class="ftc-content">
+                <div class="ftc-text">
+                    <p class="eyebrow">OUR COMPETITION</p>
+
+                    <h2>What is <span class="text-lavender">FIRST Tech Challenge?</span></h2>
+
+                    <p>
+                        FIRST Tech Challenge is a robotics competition
+                        where teams design, build, programme and operate
+                        robots to complete a new challenge each season.
+                    </p>
+
+                    <p>
+                        It combines engineering, coding, creativity
+                        and collaboration, giving students the chance
+                        to develop practical skills while working as
+                        a team.
+                    </p>
+
+                    <a href="https://www.firstinspires.org/programs/ftc"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="text-link">
+                        Discover FIRST Tech Challenge ↗
+                    </a>
+                </div>
+
+                <div class="ftc-number-card">
+                    <span class="ftc-number">37863</span>
+                    <p>Our FTC team number</p>
+                    <span class="ftc-small-text">CYBERCOOKIES</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- EXPLORE MORE -->
+        <section class="about-explore section-padding">
+            <div class="section-heading">
+                <p class="eyebrow">EXPLORE CYBERCOOKIES</p>
+                <h2>There's more to <span class="text-lavender">discover.</span></h2>
+            </div>
+
+            <div class="about-explore-grid">
+
+                <a href="think.html" class="about-explore-card">
+                    <span class="explore-icon">🤖</span>
+                    <h3>Our Robot</h3>
+                    <p>Explore our engineering, design and coding journey.</p>
+                    <span class="text-link">Explore →</span>
+                </a>
+
+                <a href="outreach.html" class="about-explore-card">
+                    <span class="explore-icon">🌍</span>
+                    <h3>Our Outreach</h3>
+                    <p>See how we share our enthusiasm for STEM.</p>
+                    <span class="text-link">Discover →</span>
+                </a>
+
+                <a href="sponsors.html" class="about-explore-card">
+                    <span class="explore-icon">💜</span>
+                    <h3>Our Sponsors</h3>
+                    <p>Meet the people and organisations supporting us.</p>
+                    <span class="text-link">Meet them →</span>
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- CONTACT CTA -->
+        <section class="about-contact section-padding">
+            <div class="about-contact-card">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Interested in what we do?</h2>
+
+                <p>
+                    Whether you would like to support our team,
+                    collaborate with us or simply find out more,
+                    we'd love to hear from you.
+                </p>
+
+                <a href="contact_us.html" class="btn btn-primary">
+                    Get in Touch →
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <span class="brand-icon">✿</span>
+                    CyberCookies
+                </a>
+
+                <p>
+                    Building robots, learning together and inspiring
+                    the next generation of STEM creators.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <a href="index.html">Home</a>
+                <a href="connect.html">About Us</a>
+                <a href="think.html">Our Robot</a>
                 <a href="outreach.html">Outreach</a>
             </div>
-        </div>
 
-        <a href="think.html" class="nav-link">Robot</a>
-        <a href="sponsors.html" class="nav-link">Sponsors</a>
-        <a href="contact_us.html" class="nav-link">Contact</a>
-    </nav>
-
-    <a class="youtube-pill" href="https://www.youtube.com/channel/UC4KKYs1yAHdeZ5l2COskjWQ" target="_blank" rel="noopener noreferrer">
-        <span class="youtube-icon">▶</span>
-        @CyberCookies-FTC
-    </a>
-</header>
-
-<main>
-
-    <!-- ABOUT INTRO -->
-
-    <section class="about-hero">
-
-        <div class="about-hero-copy">
-            <span class="eyebrow pink-eyebrow">GET TO KNOW US</span>
-
-            <h1>
-                Inspiring young girls to build the
-                <span>future of STEM.</span>
-            </h1>
-
-            <p>
-                We are CyberCookies #37863, an all-girls rookie team
-                competing in FIRST® Tech Challenge.
-            </p>
-
-            <p>
-                Our team is passionate about engineering, robotics and
-                programming, with a shared ambition to encourage more
-                girls to pursue opportunities in STEM.
-            </p>
-
-            <p>
-                As we develop our competition robot, we are learning
-                new skills, exploring ideas and discovering what we
-                can achieve together.
-            </p>
-
-            <a href="think.html" class="primary-button">
-                Discover our robot <span>→</span>
-            </a>
-        </div>
-
-        <div class="about-quote-card">
-            <div class="about-quote-icon">✧</div>
-
-            <blockquote>
-                "By building a robot, we're building more than
-                engineering skills. We're building confidence,
-                creativity and opportunities for the future."
-            </blockquote>
-
-            <div class="quote-divider"></div>
-
-            <a href="sponsors.html" class="text-link">
-                Support our journey <span>→</span>
-            </a>
-        </div>
-
-    </section>
-
-
-    <!-- OUR STORY -->
-
-    <section class="about-story">
-
-        <div class="story-heading">
-            <span class="eyebrow">OUR STORY</span>
-            <h2>A journey fuelled by <span>curiosity.</span></h2>
-        </div>
-
-        <div class="story-content">
-
-            <div class="story-main">
-                <p>
-                    Every great idea starts with curiosity. For us,
-                    that curiosity led to robotics and the exciting
-                    world of FIRST Tech Challenge.
-                </p>
-
-                <p>
-                    As a rookie team, we are beginning our FTC journey
-                    by learning how to design, build and programme
-                    a competition robot. We are gaining experience
-                    through experimenting, problem-solving and
-                    improving our ideas.
-                </p>
-
-                <p>
-                    We know there is plenty to learn, and that is
-                    what makes the journey exciting. Each challenge
-                    gives us another opportunity to develop our
-                    skills and grow as a team.
-                </p>
-            </div>
-
-            <div class="story-side-card">
-                <span class="story-side-label">OUR ROOKIE SEASON</span>
-                <div class="story-season">2026/27</div>
-                <h3>Where it all begins.</h3>
-                <p>
-                    Our first season of learning, creating,
-                    collaborating and competing in FIRST Tech Challenge.
-                </p>
-                <span class="season-decoration">✳</span>
+            <div class="footer-links">
+                <h4>Get Involved</h4>
+                <a href="sponsors.html">Sponsors</a>
+                <a href="contact_us.html">Contact Us</a>
+                <a href="https://www.youtube.com/channel/UC4KKYs1yAHdeZ5l2COskjWQ"
+                   target="_blank"
+                   rel="noopener noreferrer">YouTube ↗</a>
             </div>
 
         </div>
 
-    </section>
-
-
-    <!-- OUR VALUES -->
-
-    <section class="about-values">
-
-        <div class="section-heading">
-            <span class="eyebrow pink-eyebrow">WHAT DRIVES US</span>
-            <h2>More than <span>robotics.</span></h2>
-            <p>
-                The values that shape how we learn, work and grow together.
-            </p>
+        <div class="footer-bottom">
+            <p>© 2026 CyberCookies FTC #37863. All rights reserved.</p>
+            <p>Made with curiosity and a little bit of cookie magic 🍪</p>
         </div>
-
-        <div class="values-grid">
-
-            <article class="value-card">
-                <div class="value-icon lavender-icon">✧</div>
-                <h3>Curiosity</h3>
-                <p>
-                    Asking questions, exploring possibilities and
-                    being open to learning something new.
-                </p>
-            </article>
-
-            <article class="value-card">
-                <div class="value-icon pink-icon">♡</div>
-                <h3>Inclusivity</h3>
-                <p>
-                    Helping create a welcoming environment where
-                    more young people can discover STEM.
-                </p>
-            </article>
-
-            <article class="value-card">
-                <div class="value-icon green-icon">⚙</div>
-                <h3>Innovation</h3>
-                <p>
-                    Turning ideas into reality through creativity,
-                    experimentation and problem-solving.
-                </p>
-            </article>
-
-            <article class="value-card">
-                <div class="value-icon lavender-icon">✦</div>
-                <h3>Teamwork</h3>
-                <p>
-                    Sharing ideas, learning from one another and
-                    working towards a common goal.
-                </p>
-            </article>
-
-        </div>
-
-    </section>
-
-
-    <!-- CONNECT WITH US -->
-
-    <section class="about-connect">
-
-        <div class="connect-heading">
-            <span class="eyebrow green-eyebrow">BETTER TOGETHER</span>
-            <h2>Great things happen when we <span>connect.</span></h2>
-            <p>
-                We believe that collaboration and shared knowledge
-                are an important part of the robotics journey.
-            </p>
-        </div>
-
-        <div class="connect-cards">
-
-            <article class="connect-card">
-                <div class="connect-card-icon">⌘</div>
-                <h3>Industry Professionals</h3>
-                <p>
-                    Learning from people with experience in
-                    engineering, technology, design and other
-                    STEM careers.
-                </p>
-            </article>
-
-            <article class="connect-card">
-                <div class="connect-card-icon">⚙</div>
-                <h3>Fellow FTC Teams</h3>
-                <p>
-                    Sharing ideas, exchanging experiences and
-                    building connections with other robotics teams.
-                </p>
-            </article>
-
-            <article class="connect-card">
-                <div class="connect-card-icon">♡</div>
-                <h3>Our Community</h3>
-                <p>
-                    Connecting with schools, young people and
-                    organisations to share our enthusiasm for STEM.
-                </p>
-            </article>
-
-        </div>
-
-    </section>
-
-
-    <!-- FINAL CTA -->
-
-    <section class="about-final-cta">
-
-        <span class="eyebrow">LET'S BUILD SOMETHING TOGETHER</span>
-
-        <h2>Curious about what we're creating?</h2>
-
-        <p>
-            Whether you're a potential mentor, sponsor, fellow FTC team
-            or simply interested in our journey, we'd love to connect.
-        </p>
-
-        <div class="hero-buttons">
-            <a href="contact_us.html" class="primary-button">
-                Get in touch <span>→</span>
-            </a>
-
-            <a href="outreach.html" class="secondary-button">
-                Explore our outreach
-            </a>
-        </div>
-
-    </section>
-
-</main>
-
-
-<footer class="site-footer">
-    <div class="footer-main">
-
-        <div>
-            <a href="index.html" class="footer-brand">CyberCookies<span>.</span></a>
-            <p>All-girls rookie robotics team inspiring young women in STEM.</p>
-        </div>
-
-        <div class="footer-links">
-            <a href="index.html">Home</a>
-            <a href="connect.html">About</a>
-            <a href="think.html">Robot</a>
-            <a href="sponsors.html">Sponsors</a>
-            <a href="outreach.html">Outreach</a>
-            <a href="contact_us.html">Contact</a>
-        </div>
-
-        <div class="footer-contact">
-            <a href="mailto:cybercookies.ftc@gmail.com">cybercookies.ftc@gmail.com</a>
-            <a href="https://www.youtube.com/channel/UC4KKYs1yAHdeZ5l2COskjWQ" target="_blank" rel="noopener noreferrer">@CyberCookies-FTC</a>
-        </div>
-
-    </div>
-
-    <div class="footer-bottom">
-        <span>© 2026 CyberCookies · FIRST® Tech Challenge Team #37863</span>
-        <span>Think. Create. Connect.</span>
-    </div>
-</footer>
+    </footer>
 
 </body>
 </html>
