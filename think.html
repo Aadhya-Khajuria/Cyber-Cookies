@@ -1,302 +1,456 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Think | CyberCookies</title>
-
-  <link rel="stylesheet" href="styles.css">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the robot, engineering and programming journey of CyberCookies FTC team 37863.">
+    <title>Our Robot | CyberCookies</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-  <nav class="navbar">
+    <!-- NAVIGATION -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="brand">
+                <span class="brand-icon">✿</span>
+                CyberCookies
+            </a>
 
-    <a href="index.html" class="logo">
-      Cyber<span>Cookies.</span>
-    </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="connect.html">About Us</a></li>
+                <li><a href="think.html" class="active">Our Robot</a></li>
+                <li><a href="outreach.html">Outreach</a></li>
+                <li><a href="sponsors.html">Sponsors</a></li>
+                <li><a href="contact_us.html">Contact</a></li>
+            </ul>
 
-    <ul class="nav-links">
+            <a href="https://www.youtube.com/channel/UC4KKYs1yAHdeZ5l2COskjWQ"
+               class="youtube-link"
+               target="_blank"
+               rel="noopener noreferrer">
+                YouTube ↗
+            </a>
+        </nav>
+    </header>
 
-      <li><a href="index.html">Home</a></li>
 
-      <li><a href="sponsors.html">Sponsors</a></li>
+    <main>
 
-      <li class="dropdown">
-        <a href="#" class="dropbtn active">Achievements ▾</a>
+        <!-- HERO -->
+        <section class="robot-hero">
+            <div class="robot-hero-content">
+                <p class="eyebrow">DESIGN • BUILD • CODE • CREATE</p>
 
-        <div class="dropdown-content">
-          <a href="connect.html">Connect</a>
-          <a href="think.html">Think</a>
-          <a href="outreach.html">Outreach</a>
+                <h1>
+                    Meet our
+                    <span class="text-lavender">robot.</span>
+                </h1>
+
+                <p>
+                    Every great robot starts with an idea.
+                    Discover how CyberCookies approaches engineering,
+                    programming and the challenges of FIRST Tech Challenge.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#robot-build" class="btn btn-primary">
+                        Explore Our Build
+                    </a>
+
+                    <a href="#engineering" class="btn btn-secondary">
+                        Our Engineering
+                    </a>
+                </div>
+            </div>
+
+            <div class="robot-hero-visual">
+                <div class="robot-image-card">
+                    <img src="robot-1.jpg"
+                         alt="CyberCookies FTC robot"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                    <div class="image-placeholder" style="display:none;">
+                        <span>🤖</span>
+                        <p>Add your robot photograph here</p>
+                    </div>
+
+                    <span class="robot-image-decoration">✦</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <section class="robot-intro section-padding">
+            <div class="section-heading">
+                <p class="eyebrow">OUR FTC JOURNEY</p>
+                <h2>From an idea to <span class="text-lavender">engineering.</span></h2>
+            </div>
+
+            <div class="robot-intro-content">
+                <div class="robot-intro-text">
+                    <p>
+                        As a FIRST Tech Challenge team, we take on the
+                        challenge of designing, building and programming
+                        a robot to compete in the season's challenge.
+                    </p>
+
+                    <p>
+                        Our journey involves learning how different
+                        mechanical, electrical and software systems
+                        work together. We test ideas, solve problems
+                        and improve our designs as we go.
+                    </p>
+
+                    <p>
+                        We are constantly learning, experimenting
+                        and developing our skills as engineers.
+                    </p>
+                </div>
+
+                <div class="robot-intro-card">
+                    <span class="robot-intro-icon">⚙️</span>
+                    <h3>Our approach</h3>
+                    <p>
+                        Think creatively. Build carefully. Test often.
+                        Learn from every iteration.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ROBOT SHOWCASE -->
+        <section id="robot-build" class="robot-showcase-section section-padding">
+
+            <div class="section-heading">
+                <p class="eyebrow">MEET THE MACHINE</p>
+                <h2>Built by <span class="text-lavender">CyberCookies.</span></h2>
+                <p>
+                    A closer look at the robot we have been developing
+                    for FIRST Tech Challenge.
+                </p>
+            </div>
+
+            <div class="robot-showcase-card">
+
+                <div class="robot-showcase-image">
+                    <img src="robot-2.jpg"
+                         alt="CyberCookies robot build"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                    <div class="image-placeholder" style="display:none;">
+                        <span>📸</span>
+                        <p>Add a photograph of your robot</p>
+                    </div>
+                </div>
+
+                <div class="robot-showcase-description">
+                    <p class="eyebrow">FTC TEAM #37863</p>
+
+                    <h3>Our robot, our creation.</h3>
+
+                    <p>
+                        Our robot is the result of teamwork,
+                        experimentation and hands-on engineering.
+                        Each component has a role in helping the
+                        machine perform during competition.
+                    </p>
+
+                    <p>
+                        As we continue developing our design,
+                        we look for opportunities to improve
+                        reliability, functionality and performance.
+                    </p>
+
+                    <span class="robot-tag">FIRST Tech Challenge</span>
+                    <span class="robot-tag">Engineering</span>
+                    <span class="robot-tag">Programming</span>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ENGINEERING -->
+        <section id="engineering" class="robot-engineering-section section-padding">
+
+            <div class="section-heading">
+                <p class="eyebrow">BEHIND THE BUILD</p>
+                <h2>The engineering <span class="text-lavender">behind it all.</span></h2>
+                <p>
+                    A robot is made up of different systems that
+                    need to work together.
+                </p>
+            </div>
+
+            <div class="robot-engineering-grid">
+
+                <article class="robot-engineering-card lavender-card">
+                    <span class="engineering-icon">🔩</span>
+                    <h3>Mechanical Design</h3>
+                    <p>
+                        Exploring the structure, mechanisms and
+                        moving parts that make our robot work.
+                    </p>
+                </article>
+
+                <article class="robot-engineering-card pink-card">
+                    <span class="engineering-icon">🔌</span>
+                    <h3>Electronics</h3>
+                    <p>
+                        Understanding motors, sensors, wiring
+                        and the robot's control hardware.
+                    </p>
+                </article>
+
+                <article class="robot-engineering-card mint-card">
+                    <span class="engineering-icon">💻</span>
+                    <h3>Programming</h3>
+                    <p>
+                        Writing and testing code to control
+                        the robot and its different functions.
+                    </p>
+                </article>
+
+                <article class="robot-engineering-card peach-card">
+                    <span class="engineering-icon">🧪</span>
+                    <h3>Testing & Improvement</h3>
+                    <p>
+                        Testing ideas, identifying problems
+                        and making improvements through iteration.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- DESIGN PROCESS -->
+        <section class="robot-process-section section-padding">
+
+            <div class="section-heading">
+                <p class="eyebrow">HOW WE WORK</p>
+                <h2>Our design <span class="text-lavender">process.</span></h2>
+                <p>
+                    Engineering is a cycle of thinking, creating,
+                    testing and improving.
+                </p>
+            </div>
+
+            <div class="robot-process-grid">
+
+                <article class="robot-process-card">
+                    <span class="process-number">01</span>
+                    <span class="process-icon">💡</span>
+                    <h3>Plan</h3>
+                    <p>
+                        Understand the challenge, research ideas
+                        and decide what we want to achieve.
+                    </p>
+                </article>
+
+                <article class="robot-process-card">
+                    <span class="process-number">02</span>
+                    <span class="process-icon">📐</span>
+                    <h3>Design</h3>
+                    <p>
+                        Explore possible solutions and think
+                        about how the robot should work.
+                    </p>
+                </article>
+
+                <article class="robot-process-card">
+                    <span class="process-number">03</span>
+                    <span class="process-icon">🔧</span>
+                    <h3>Build</h3>
+                    <p>
+                        Turn our ideas into physical components
+                        and working mechanisms.
+                    </p>
+                </article>
+
+                <article class="robot-process-card">
+                    <span class="process-number">04</span>
+                    <span class="process-icon">🧪</span>
+                    <h3>Test & Improve</h3>
+                    <p>
+                        Evaluate how everything works and
+                        make changes where needed.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+
+        <!-- ROBOT GALLERY -->
+        <section class="robot-gallery-section section-padding">
+
+            <div class="section-heading">
+                <p class="eyebrow">A CLOSER LOOK</p>
+                <h2>Inside our <span class="text-lavender">workshop.</span></h2>
+                <p>
+                    A few snapshots of the building, testing
+                    and creative process.
+                </p>
+            </div>
+
+            <div class="robot-gallery-grid">
+
+                <div class="robot-gallery-item">
+                    <img src="robot-3.jpg"
+                         alt="CyberCookies robot components"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                    <div class="image-placeholder" style="display:none;">
+                        <span>📸</span>
+                        <p>Add a components photo</p>
+                    </div>
+
+                    <div class="gallery-caption">
+                        <h3>Our Components</h3>
+                        <p>The parts that bring our robot together.</p>
+                    </div>
+                </div>
+
+                <div class="robot-gallery-item">
+                    <img src="robot-4.jpg"
+                         alt="CyberCookies team working on the robot"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                    <div class="image-placeholder" style="display:none;">
+                        <span>📸</span>
+                        <p>Add a building photo</p>
+                    </div>
+
+                    <div class="gallery-caption">
+                        <h3>Building Together</h3>
+                        <p>Teamwork in action.</p>
+                    </div>
+                </div>
+
+                <div class="robot-gallery-item">
+                    <img src="robot-5.jpg"
+                         alt="CyberCookies robot testing"
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+
+                    <div class="image-placeholder" style="display:none;">
+                        <span>📸</span>
+                        <p>Add a testing photo</p>
+                    </div>
+
+                    <div class="gallery-caption">
+                        <h3>Testing & Learning</h3>
+                        <p>Every test helps us understand more.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- LEARNING -->
+        <section class="robot-learning-section section-padding">
+
+            <div class="robot-learning-card">
+
+                <div class="robot-learning-icon">🧠</div>
+
+                <div class="robot-learning-content">
+                    <p class="eyebrow">MORE THAN ENGINEERING</p>
+
+                    <h2>Skills that go beyond the robot.</h2>
+
+                    <p>
+                        Through FTC, we develop skills in problem-solving,
+                        communication, planning, creativity and teamwork.
+                        These are skills we can take into future projects
+                        and opportunities.
+                    </p>
+
+                    <a href="connect.html" class="text-link">
+                        Learn more about our team →
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- FINAL CTA -->
+        <section class="robot-final-cta section-padding">
+
+            <div class="robot-final-card">
+                <p class="eyebrow">FOLLOW OUR JOURNEY</p>
+
+                <h2>There's always something new to build.</h2>
+
+                <p>
+                    Follow CyberCookies as we continue learning,
+                    designing and developing our robot.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="outreach.html" class="btn btn-primary">
+                        Explore Our Outreach
+                    </a>
+
+                    <a href="contact_us.html" class="btn btn-secondary">
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="index.html" class="brand">
+                    <span class="brand-icon">✿</span>
+                    CyberCookies
+                </a>
+
+                <p>
+                    Building robots, learning together and inspiring
+                    the next generation of STEM creators.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <a href="index.html">Home</a>
+                <a href="connect.html">About Us</a>
+                <a href="think.html">Our Robot</a>
+                <a href="outreach.html">Outreach</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Get Involved</h4>
+                <a href="sponsors.html">Sponsors</a>
+                <a href="contact_us.html">Contact Us</a>
+                <a href="https://www.youtube.com/channel/UC4KKYs1yAHdeZ5l2COskjWQ"
+                   target="_blank"
+                   rel="noopener noreferrer">YouTube ↗</a>
+            </div>
+
         </div>
 
-      </li>
-
-      <li><a href="contact_us.html">Contact Us</a></li>
-
-    </ul>
-
-  </nav>
-
-
-  <main>
-
-    <!-- HERO SECTION -->
-
-    <section class="think-hero">
-
-      <p class="eyebrow">OUR FTC JOURNEY · 02</p>
-
-      <h1>
-        Curiosity meets
-        <span>engineering.</span>
-      </h1>
-
-      <p>
-        Every great robot starts with an idea.
-        Explore the science, mathematics, programming
-        and engineering behind our journey as we
-        transform ideas into solutions.
-      </p>
-
-      <div class="think-tag">
-        ✳ DESIGN · DEVELOP · DISCOVER
-      </div>
-
-    </section>
-
-
-    <!-- INTRODUCTION -->
-
-    <section class="think-intro">
-
-      <div>
-        <p class="eyebrow">THE THINKING BEHIND THE BUILD</p>
-
-        <h2>It's not just about building a robot.</h2>
-      </div>
-
-      <p>
-        As a rookie FTC team, we're learning to approach
-        engineering challenges through experimentation,
-        problem-solving and collaboration. From understanding
-        mechanical systems to writing code and analysing
-        test results, every decision helps us become
-        better engineers.
-      </p>
-
-    </section>
-
-
-    <!-- ENGINEERING AREAS -->
-
-    <section class="think-areas">
-
-      <p class="eyebrow">EXPLORE OUR ENGINEERING</p>
-
-      <h2>What goes into our robot?</h2>
-
-      <div class="think-grid">
-
-        <div class="think-card">
-
-          <span class="card-number">01</span>
-
-          <div class="think-icon">⚙</div>
-
-          <h3>Design & Build</h3>
-
-          <p>
-            Exploring mechanical design, robot
-            construction, component selection
-            and structural improvements.
-          </p>
-
+        <div class="footer-bottom">
+            <p>© 2026 CyberCookies FTC #37863. All rights reserved.</p>
+            <p>Made with curiosity and a little bit of cookie magic 🍪</p>
         </div>
-
-
-        <div class="think-card">
-
-          <span class="card-number">02</span>
-
-          <div class="think-icon">⌨</div>
-
-          <h3>Programming</h3>
-
-          <p>
-            Developing our programming skills,
-            understanding control systems and
-            exploring autonomous robot behaviour.
-          </p>
-
-        </div>
-
-
-        <div class="think-card">
-
-          <span class="card-number">03</span>
-
-          <div class="think-icon">∑</div>
-
-          <h3>Science & Mathematics</h3>
-
-          <p>
-            Applying mathematical calculations
-            and scientific principles to understand
-            and improve our robot's performance.
-          </p>
-
-        </div>
-
-
-        <div class="think-card">
-
-          <span class="card-number">04</span>
-
-          <div class="think-icon">↗</div>
-
-          <h3>Testing & Iteration</h3>
-
-          <p>
-            Testing our designs, analysing results,
-            identifying problems and making
-            improvements based on evidence.
-          </p>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- ROBOT DEVELOPMENT -->
-
-    <section class="think-robot">
-
-      <div class="think-robot-content">
-
-        <p class="eyebrow">OUR STARTING POINT</p>
-
-        <h2>Meet our robot.</h2>
-
-        <p>
-          We're currently using the REV Robotics
-          Starter Bot as the foundation of our
-          robot development.
-        </p>
-
-        <p>
-          Through building, testing and experimenting,
-          we're exploring how different mechanical
-          and programming decisions influence
-          the robot's capabilities.
-        </p>
-
-      </div>
-
-      <div class="think-robot-image">
-
-        <img src="robot.jpg" alt="CyberCookies REV Robotics Starter Bot">
-
-        <span>REV ROBOTICS · STARTER BOT</span>
-
-      </div>
-
-    </section>
-
-
-    <!-- ENGINEERING PROCESS -->
-
-    <section class="engineering-process">
-
-      <p class="eyebrow">HOW WE APPROACH PROBLEMS</p>
-
-      <h2>Our engineering process.</h2>
-
-      <div class="process-grid">
-
-        <div class="process-item">
-          <span>01</span>
-          <h3>Identify</h3>
-          <p>Understand the challenge and identify what needs solving.</p>
-        </div>
-
-        <div class="process-item">
-          <span>02</span>
-          <h3>Design</h3>
-          <p>Explore possible solutions and develop our ideas.</p>
-        </div>
-
-        <div class="process-item">
-          <span>03</span>
-          <h3>Build</h3>
-          <p>Turn our designs into working mechanical and software systems.</p>
-        </div>
-
-        <div class="process-item">
-          <span>04</span>
-          <h3>Test</h3>
-          <p>Experiment, collect data and evaluate performance.</p>
-        </div>
-
-        <div class="process-item">
-          <span>05</span>
-          <h3>Improve</h3>
-          <p>Learn from results and refine our solutions.</p>
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- CONCLUSION -->
-
-    <section class="think-cta">
-
-      <p class="eyebrow">LEARN. EXPERIMENT. INNOVATE.</p>
-
-      <h2>Every challenge is an opportunity to think differently.</h2>
-
-      <p>
-        Follow our engineering journey as we explore,
-        experiment and develop our robot throughout
-        the FTC season.
-      </p>
-
-      <a href="contact_us.html" class="primary-btn">
-        Get in touch →
-      </a>
-
-    </section>
-
-  </main>
-
-
-  <footer>
-
-    <a href="index.html" class="footer-logo">
-      CyberCookies.
-    </a>
-
-    <p>FIRST Tech Challenge · 2026/27</p>
-
-    <p>Think. Create. Connect.</p>
-
-  </footer>
+    </footer>
 
 </body>
-
 </html>
-
