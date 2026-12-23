@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,7 +11,6 @@
 
     <link rel="stylesheet" href="styles.css">
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -35,13 +35,12 @@
             </button>
 
             <ul class="nav-links">
-                <li><a href="about.html">About</a></li>
-                <li><a href="robot.html">Robot</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="learning.html">Learning</a></li>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="connect.html">About</a></li>
+                <li><a href="think.html">Robot & Learning</a></li>
                 <li><a href="outreach.html">Outreach</a></li>
                 <li><a href="sponsors.html">Sponsors</a></li>
-                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact_us.html">Contact</a></li>
             </ul>
 
             <a href="https://www.youtube.com/channel/UC4KKYs1yAHdeZ5l2COskjWQ"
@@ -57,7 +56,7 @@
 
     <main>
 
-        <!-- HERO SECTION -->
+        <!-- HERO -->
         <section class="home-hero">
 
             <div class="hero-content">
@@ -82,7 +81,7 @@
                         Sponsor Us <span>→</span>
                     </a>
 
-                    <a href="robot.html" class="btn btn-secondary">
+                    <a href="think.html" class="btn btn-secondary">
                         Meet Our Robot
                     </a>
                 </div>
@@ -95,7 +94,7 @@
             </div>
 
 
-            <!-- ROBOT IMAGE CARD -->
+            <!-- ROBOT SHOWCASE -->
             <div class="hero-visual">
 
                 <div class="robot-showcase">
@@ -106,14 +105,16 @@
                     </div>
 
                     <div class="robot-image">
-                        <img src="robot-1.jpg"
-                             alt="CyberCookies' REV Starter Bot"
-                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <img
+                            src="robot-1.jpg"
+                            alt="CyberCookies robot"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                        >
 
                         <div class="image-placeholder">
                             <span>📷</span>
                             <strong>Add robot-1.jpg here</strong>
-                            <small>Place the photo in the same folder as index.html</small>
+                            <small>Place your robot photo beside index.html</small>
                         </div>
                     </div>
 
@@ -157,25 +158,24 @@
                     to turn an idea into something real.
                 </p>
 
-                <a href="about.html" class="text-link">
+                <a href="connect.html" class="text-link">
                     Get to know us <span>→</span>
                 </a>
 
             </div>
-
 
             <div class="about-quote-card">
 
                 <div class="quote-icon">✦</div>
 
                 <blockquote>
-                    "By building robots, we're also building confidence,
+                    By building robots, we're also building confidence,
                     creativity and opportunities for the next generation
-                    of engineers."
+                    of engineers.
                 </blockquote>
 
-                <a href="sponsors.html" class="text-link">
-                    Support our journey <span>→</span>
+                <a href="connect.html" class="text-link">
+                    Discover our team <span>→</span>
                 </a>
 
             </div>
@@ -183,7 +183,7 @@
         </section>
 
 
-        <!-- TEAM STATISTICS -->
+        <!-- TEAM STATS -->
         <section class="stats-section section-padding">
 
             <div class="stats-grid">
@@ -221,18 +221,22 @@
         <section class="explore-section section-padding">
 
             <div class="section-heading">
+
                 <span class="section-label">EXPLORE CYBERCOOKIES</span>
+
                 <h2>There's more to our journey.</h2>
+
                 <p>
                     From our first robot to the ideas, experiments and
                     experiences that make our team who we are.
                 </p>
+
             </div>
 
 
             <div class="explore-grid">
 
-                <a href="robot.html" class="explore-card lavender-card">
+                <a href="think.html" class="explore-card lavender-card">
                     <span class="explore-icon">🤖</span>
                     <h3>Our Robot</h3>
                     <p>
@@ -243,18 +247,7 @@
                 </a>
 
 
-                <a href="gallery.html" class="explore-card pink-card">
-                    <span class="explore-icon">📸</span>
-                    <h3>Gallery</h3>
-                    <p>
-                        Take a look behind the scenes at our
-                        build sessions, testing and team moments.
-                    </p>
-                    <span class="card-link">See our photos →</span>
-                </a>
-
-
-                <a href="learning.html" class="explore-card mint-card">
+                <a href="think.html" class="explore-card pink-card">
                     <span class="explore-icon">💡</span>
                     <h3>Learning Lab</h3>
                     <p>
@@ -265,7 +258,7 @@
                 </a>
 
 
-                <a href="outreach.html" class="explore-card peach-card">
+                <a href="outreach.html" class="explore-card mint-card">
                     <span class="explore-icon">🌍</span>
                     <h3>Outreach</h3>
                     <p>
@@ -273,6 +266,17 @@
                         for robotics and STEM with others.
                     </p>
                     <span class="card-link">Discover our impact →</span>
+                </a>
+
+
+                <a href="connect.html" class="explore-card peach-card">
+                    <span class="explore-icon">👩‍🔬</span>
+                    <h3>Our Team</h3>
+                    <p>
+                        Get to know our team, our goals and
+                        what makes CyberCookies special.
+                    </p>
+                    <span class="card-link">Meet CyberCookies →</span>
                 </a>
 
             </div>
@@ -333,18 +337,17 @@
 
             <div class="footer-links">
                 <h4>Explore</h4>
-                <a href="about.html">About</a>
-                <a href="robot.html">Our Robot</a>
-                <a href="gallery.html">Gallery</a>
-                <a href="learning.html">Learning Lab</a>
+                <a href="index.html">Home</a>
+                <a href="connect.html">About</a>
+                <a href="think.html">Robot & Learning</a>
+                <a href="outreach.html">Outreach</a>
             </div>
 
 
             <div class="footer-links">
                 <h4>Get Involved</h4>
-                <a href="outreach.html">Outreach</a>
                 <a href="sponsors.html">Sponsors</a>
-                <a href="contact.html">Contact Us</a>
+                <a href="contact_us.html">Contact Us</a>
             </div>
 
 
